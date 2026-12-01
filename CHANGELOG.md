@@ -1,8 +1,17 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `tilttek/referrals` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.1-alpha - 2026-12-01
+
+### Security
+
+- Requires `tilttek/exchange` 0.2.2-alpha, which writes the points and the line of the journal in one transaction and
+  counts the allowance again once the points move; earlier versions are no longer accepted.
 
 ## 0.1.0-alpha - 2026-11-26
 
