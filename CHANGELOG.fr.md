@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=10fbfd7455990b7e313ca7850ecd156d7642590f754423a688e8643a5dccacbe -->
+<!-- phil-dev source-sha256=bb4fdd3a6f3800af71bcc2619ad0c7f07ab38c316edbbd7e93a383528b41a6a0 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,20 @@
 Tous les changements notables de `tilttek/referrals` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-29
+
+### Sécurité
+
+- La documentation donne l'ordre d'un effacement, les parrainages avant les points, et un effaceur à copier pour
+  `phil/privacy-bundle` : dans l'autre ordre, une récompense redemandée entre les deux créditait de nouveau le membre
+  effacé.
+
+### Corrigé
+
+- Une récompense dans une devise inconnue de `tilttek/points` est refusée avant le règlement du parrainage : elle
+  prenait d'abord une place du plafond du parrain.
+- La documentation dit que `P1D` est un jour civil et `PT24H`, 24 heures.
 
 ## 0.1.3-alpha - 2026-12-16
 

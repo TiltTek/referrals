@@ -6,6 +6,20 @@ All notable changes to `tilttek/referrals` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.4-alpha - 2026-12-29
+
+### Security
+
+- The documentation gives the order of an erasure, the referrals before the points, and an eraser for
+  `phil/privacy-bundle` to copy: in the other order, a reward asked again between the two credited the erased member
+  anew.
+
+### Fixed
+
+- A reward in a currency `tilttek/points` does not know is refused before the referral is settled: it took a place of
+  the referrer's cap first.
+- The documentation says that `P1D` is a calendar day and `PT24H` 24 hours.
+
 ## 0.1.3-alpha - 2026-12-16
 
 ### Changed
